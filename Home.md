@@ -6,4 +6,5 @@ Welcome to the emergentism wiki!
 - [The big questions](BigQuestions)
 - [process of integration and synthesis of other ways of other viewpoints](integration).
 - [Intelligence beyond the species](intelligence-beyond-the-species)
+- [The illusion of convergence](illusion-of-convergence)
 - [Criticisms of emergentism](critisicm)
