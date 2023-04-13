@@ -2,4 +2,7 @@ Welcome to the emergentism wiki!
 
 - [Emergentism](emergentism)
 - [TLDR vs TS;NR](tldr)
-- big questions
+- [The big questions](BigQuestions)
+- [process of integration and synthesis of other ways of other viewpoints](integration).
+- [Intelligence beyond the species](intelligence-beyond-the-species)
+- [Criticisms of emergentism](critisicm)
