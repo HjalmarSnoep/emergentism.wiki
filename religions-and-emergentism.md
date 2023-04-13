@@ -10,4 +10,6 @@ We can therefore only be specific per religion. And even in naming these religio
 -Judaism 
 -> Christianity -> mysticism.
 
+-Universalism 
+
 Is religious emergentism is converging?
