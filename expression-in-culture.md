@@ -1,3 +1,3 @@
-- [Religious culture]
-- [language] (linguistics)
-- [art] [artforms-in-emergentism]
+- [Religious culture](religions-and-emergentism)
+- [language](linguistics)
+- [art](artforms-in-emergentism)
