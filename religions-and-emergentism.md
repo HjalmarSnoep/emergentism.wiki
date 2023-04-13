@@ -20,11 +20,14 @@ This is a big principle of emergentism. Therefore we included some new religions
 - the teachings of Wu Hsin
 - Emergentism 
 
-## Emergisitm as religion
+## Emergentism as religion
 Since a model can never contain itself, emergentism has no objection to accepting the ineveitbale ism and
 making it´s own outer doctrine for the masses. The inner teachings will remain untouched as the are in their current state
 unfinnished and wrong. Religious Emergentism can be seen as the only "true" state of emergentism.. With one of its doctrines that truth doesn´t exist or if it does.. cennot be applied to reality.
-Since the author can be considered to be an 117th level Emergentist (the current highest level) and a "quinbi" (derived from queen-bee in the old idead the head of the swarm intelligence) and says so.. it must be true?
+The author can be considered to be an 117th level adepts of the Emergentist religion (the current highest level in thre world) and 
+a "quinbi" (derived from queen-bee in the old idea of the head of a swarm intelligence) 
+or as heretics sometimes eloquenlty put it: completely nuts.. 
+The author says it can be a religion, so.. it must be true?
 
 
 
