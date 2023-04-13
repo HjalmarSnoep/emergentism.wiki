@@ -14,5 +14,8 @@ Is religious emergentism is converging? It does seem so, but please read the ill
 This is a big principle of emergentism. Therefore we included some new religions.
 
 - scientology
-- Universalism 
+- The church of the flying spaghetti monster
+- Leven met de Engelen (Jo de Gast)
+- Universalism (Tim Snoep)
+
 
