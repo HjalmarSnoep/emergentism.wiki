@@ -12,4 +12,5 @@ We can therefore only be specific per religion. And even in naming these religio
 
 -Universalism 
 
-Is religious emergentism is converging?
+Is religious emergentism is converging? It does seem so, but please read the illusion of convergence..
+This is a big principle of emergentism.
