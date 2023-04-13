@@ -10,7 +10,9 @@ We can therefore only be specific per religion. And even in naming these religio
 -Judaism 
 -> Christianity -> mysticism.
 
+Is religious emergentism is converging? It does seem so, but please read the illusion of convergence..
+This is a big principle of emergentism. Therefore we included some new religions.
+
+-scientology
 -Universalism 
 
-Is religious emergentism is converging? It does seem so, but please read the illusion of convergence..
-This is a big principle of emergentism.
